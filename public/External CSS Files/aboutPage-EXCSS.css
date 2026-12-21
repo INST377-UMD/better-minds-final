@@ -1,0 +1,129 @@
+#about-banner {
+    margin: 10px;
+    height: 230px;
+    width: auto;
+    display: flex;
+    flex-direction: row;
+}
+
+.outer-container-banner {
+    display: flex;
+    flex-direction: row;
+    flex: 1 1 auto;
+    align-items: center;
+    margin-left: 50px;
+    margin-right: 50px;
+    justify-content: space-between;
+}
+
+.inner-container-banner {
+    display: flex;
+}
+
+.about-banner-content {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
+    padding-left: 30px;
+}
+
+.about-banner-text {
+  font-size: larger;
+}
+
+.about-banner-text h1{
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+#about-title {
+    font-size: clamp(10px, 2vw + 1rem, 44px);
+    line-height: 57px;
+}
+
+#about-description {
+    font-size: clamp(10px, 2vw + 1rem, 24px);
+    color: rgba(0, 0, 0, 0.65);
+    letter-spacing: 3%;
+    line-height: 29px;
+    font-weight: 600;
+}
+
+.image-container {
+    height: clamp(180px, 1px, 200px);
+    width: clamp(500px, 1px, 600px);
+    filter: drop-shadow(#555658 -1mm 2mm 1mm);
+}
+
+#description-ladding {
+    height: 750px;
+    margin: 25px;
+    border-radius: 10px;
+    filter: drop-shadow(#000000 -2mm 2mm 1mm);
+    background-color: #1B2639;
+}
+
+#descrption-inner-container {
+    height: 100%;
+    flex: 1;
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: center;
+    padding-right: 40px;
+}
+
+.description-content {
+    margin: 60px;
+    flex: 2;
+    height: auto;
+}
+
+.mission-tab{
+    flex: 1;
+    height: fit-content;
+    align-self: center;
+    width: 30%;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: inset -2px 4px 5px 3px black;
+
+}
+
+#description-title {
+    margin: 5px;
+    color: white;
+    font-size: 35px;
+    line-height: 48px;
+    font-weight: 600;
+}
+
+#description-text {
+    margin: 5px;
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 30px;
+    line-height: 50px;
+    font-weight: 600;
+}
+
+#mission-title {
+    margin: 5px;
+    color: black;
+    font-size: 22px;
+    line-height: 48px;
+    font-weight: 600;
+}
+
+#mission-text {
+    margin: 5px;
+    color: rgba(0, 0, 0, 0.6);
+    font-size: 18px;
+    line-height: 35px;
+    font-weight: 600;
+}
+
+#symbols-container {
+    display: flex;
+    justify-content: space-evenly;
+}

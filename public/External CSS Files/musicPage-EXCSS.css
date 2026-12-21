@@ -1,0 +1,116 @@
+#music-page {
+    width: 100%;
+}
+
+#music-header {
+    flex: 3;
+
+}
+
+.music-services-container {
+    margin: 20px;
+    gap: 15px;
+    display: flex;
+}
+
+#page-title {
+    color: #573DAC;
+    font-size: 40px;
+    font-weight: 500;
+    margin: 10px;
+    margin-top: 25px;
+    margin-bottom: 0px;
+    padding: 10px;
+}
+
+#page-subtitle {
+    color: rgba(0, 0, 0, 0.50);
+    font-size: 25px;
+    font-weight: 500;
+    margin: 10px;
+    padding: 10px;
+    margin-top: 0px;
+}
+
+#music-header {
+    flex: 2;
+}
+.music-service {
+    flex: 1;
+    display: flex;
+    background-color: white;
+    border-radius: 10px;
+    border: 3px solid transparent;
+}
+
+#youtube-box:hover {
+    border: 3px solid rgba(255, 0, 51, 1);
+}
+
+#spotify-box:hover {
+    border: 3px solid rgba(30, 215, 96, 1);
+}
+
+.music-service-inner-container {
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 10px;
+}
+.music-icon {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.service-box{
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    font-weight: 500;
+    font-size: 17px;
+    letter-spacing: 1px;
+}
+
+#service-text {
+    color: rgba(0, 0, 0, 0.75)
+}
+
+.service-button {
+    flex: 1;
+    margin: 10px;
+    height: 50px;
+    border: 2px solid transparent;
+    border-radius: 10px;
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+}
+
+#youtube-button {
+    background-color: rgba(255, 0, 51, 1);
+}
+
+#youtube-button:hover {
+    background: linear-gradient(
+    90deg,
+    rgba(40, 40, 40, 1) 0%,
+    rgba(255, 0, 51, 1) 100%
+  );
+}
+
+#spotify-button {
+    background-color: rgba(30, 215, 96, 1);
+}
+
+#spotify-button:hover {
+    background: linear-gradient(
+    90deg,
+    rgba(40, 40, 40, 1) 0%,
+    rgba(30, 215, 96, 1) 100%
+  );
+}

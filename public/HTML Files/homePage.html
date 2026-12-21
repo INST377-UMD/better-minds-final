@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Better Minds Homepage</title>
+    <link rel="stylesheet" href="../External CSS Files/homepage-EXCSS.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
+    <script src="../External JS Files/homePage-EXJS.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <!-- Navigation Bar -->
+      <nav class="navbar">
+        <div class="nav-bar-container">
+          <!--Left Elements Container-->
+          <div class="nav-elements" id="left-elements-container">
+            <div class="nav-elements-inner-container">
+              <!---Profile Icon Container-->
+              <div class="logo-text-container" id="profile">
+                <a href="profilePage.html" class="page-link">
+                  <div class="hover-container-icons">
+                    <div class="logo-container" id="profile-svg">
+                      <img
+                        src="../Visual Assets/profile-icon-gray.svg"
+                        role="img"
+                        class="img-base"
+                      />
+                      <img
+                        src="../Visual Assets/profile-icon-white.svg"
+                        role="img"
+                        class="img-hover"
+                      />
+                    </div>
+                    <div class="text-container">
+                      <p>Profile</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <div class="logo-container divider">
+                <img src="../Visual Assets/divider-outer.svg" />
+              </div>
+              <!---Home Icon Container-->
+              <div class="logo-text-container" id="home">
+                <a href="homePage.html" class="page-link">
+                  <div class="hover-container-icons">
+                    <div class="logo-container">
+                      <img
+                        src="../Visual Assets/home-icon-gray.svg"
+                        role="img"
+                        class="img-base"
+                      />
+                      <img
+                        src="../Visual Assets/home-icon-white.svg"
+                        role="img"
+                        class="img-hover"
+                      />
+                    </div>
+                    <div class="text-container">
+                      <p>Home</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <!--Outer Divider-->
+              <div class="logo-container divider">
+                <img src="../Visual Assets/divider-outer.svg" />
+              </div>
+              <!---Calendar Icon Container-->
+              <div class="logo-text-container" id="calendar">
+                <a href="calendarPage.html" class="page-link">
+                  <div class="hover-container-icons">
+                    <div class="logo-container">
+                      <img
+                        src="../Visual Assets/calendar-icon-gray.svg"
+                        role="img"
+                        class="img-base"
+                      />
+                      <img
+                        src="../Visual Assets/calendar-icon-white.svg"
+                        role="img"
+                        class="img-hover"
+                      />
+                    </div>
+                    <div class="text-container"><p>Calendar</p></div>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+          <!--Inner Divider-->
+          <div class="logo-container divider">
+            <img src="../Visual Assets/divider-inner.svg" />
+          </div>
+          <!--Center Elements Container-->
+          <div class="nav-elements" id="center-elements-container">
+            <div class="nav-elements-inner-container">
+              <!---Previous Page Icon Container-->
+              <div class="logo-text-container push-start" id="previous-page">
+                <div class="hover-container-icons">
+                  <div class="logo-container">
+                    <img
+                      src="../Visual Assets/last-page-icon-gray.svg"
+                      role="img"
+                      class="img-base"
+                    />
+                    <img
+                      src="../Visual Assets/last-page-icon-white.svg"
+                      role="img"
+                      class="img-hover"
+                    />
+                  </div>
+                </div>
+              </div>
+              <!---Notes Icon Container-->
+              <div class="logo-text-container center" id="notes">
+                <a href="notesPage.html" class="page-link">
+                  <div class="hover-container-icons">
+                    <div class="logo-container">
+                      <img
+                        src="../Visual Assets/notes-icon-gray.svg"
+                        role="img"
+                        class="img-base"
+                      />
+                      <img
+                        src="../Visual Assets/notes-icon-white.svg"
+                        role="img"
+                        class="img-hover"
+                      />
+                    </div>
+                    <div class="text-container">
+                      <p>Notes</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <!---Next Page Icon Container-->
+              <div class="logo-text-container push-end" id="next-page">
+                <div class="hover-container-icons">
+                  <div class="logo-container">
+                    <img
+                      src="../Visual Assets/next-page-icon-gray.svg"
+                      role="img"
+                      class="img-base"
+                    />
+                    <img
+                      src="../Visual Assets/next-page-icon-white.svg"
+                      role="img"
+                      class="img-hover"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!--Inner Divider-->
+          <div class="logo-container divider">
+            <img src="../Visual Assets/divider-inner.svg" />
+          </div>
+          <!--Right Elements Container-->
+          <div class="nav-elements" id="right-elements-container">
+            <div class="nav-elements-inner-container">
+              <!---Music Icon Container-->
+              <div class="logo-text-container" id="music">
+                <a href="musicPage.html" class="page-link">
+                  <div class="hover-container-icons">
+                    <div class="logo-container">
+                      <img
+                        src="../Visual Assets/music-icon-gray.svg"
+                        role="img"
+                        class="img-base"
+                      />
+                      <img
+                        src="../Visual Assets/music-icon-white.svg"
+                        role="img"
+                        class="img-hover"
+                      />
+                    </div>
+                    <div class="text-container">
+                      <p>Music</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <!--Outer Divider-->
+              <div class="logo-container divider">
+                <img src="../Visual Assets/divider-outer.svg" />
+              </div>
+              <!---About Icon Container-->
+              <div class="logo-text-container" id="about">
+                <a href="aboutPage.html" class="page-link">
+                  <div class="hover-container-icons">
+                    <div class="logo-container">
+                      <img
+                        src="../Visual Assets/about-icon-gray.svg"
+                        role="img"
+                        class="img-base"
+                      />
+                      <img
+                        src="../Visual Assets/about-icon-white.svg"
+                        role="img"
+                        class="img-hover"
+                      />
+                    </div>
+                    <div class="text-container">
+                      <p>About</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <div class="logo-container divider">
+                <img src="../Visual Assets/divider-outer.svg" />
+              </div>
+              <!---Help Icon Container-->
+              <div class="logo-text-container" id="help">
+                <a href="helpPage.html" class="page-link">
+                  <div class="hover-container-icons">
+                    <div class="logo-container">
+                      <img
+                        src="../Visual Assets/help-icon-gray.svg"
+                        role="img"
+                        class="img-base"
+                      />
+                      <img
+                        src="../Visual Assets/help-icon-white.svg"
+                        role="img"
+                        class="img-hover"
+                      />
+                    </div>
+                    <div class="text-container">
+                      <p>Help</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!--Welcome Banner Content Area-->
+      <div class="banner-content" id="welcome-banner">
+        <div class="left-banner" id="left-banner-container">
+          <div class="banner-text">
+            <h1>Good Evening!</h1>
+          </div>
+          <div class="banner-text">
+            <h2 id="home-page-subheading">
+              Here's everything you need in one place
+            </h2>
+          </div>
+        </div>
+        <div class="right-banner" id="right-banner-container">
+          <div class="banner-inner-container">
+            <div class="banner-info" id="weather-display">
+              <h3 id="date">/h3>
+            </div>
+          </div>
+          <div class="banner-inner-container">
+            <div class="logo-container divider">
+              <svg
+                width="5"
+                height="40"
+                viewBox="0 0 5 40"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <rect
+                  width="5"
+                  height="40"
+                  rx="2.5"
+                  fill="#1B2639"
+                  fill-opacity="0.45"
+                />
+              </svg>
+            </div>
+          </div>
+          <div class="banner-inner-container">
+            <div id="button-container">
+              <button class="header-button" onclick="getWeatherData()">
+                Click to get weather data!
+              </button>
+            </div>
+            <div class="icon-container">
+              <img src="../Visual Assets/sun-icon.svg" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Body Content Area-->
+      <div class="main-content-container">
+        <!--Calendar Tab-->
+        <div class="pager-box" id="calendar-box">
+          <div class="pager-content">
+            <div class="pager-content-inner-container">
+              <div class="icon-container">
+                <img src="../Visual Assets/big-calandar-icon-blue.svg" />
+              </div>
+              <div class="text-container-tab">
+                <h2 class="tab-header">Calendar</h2>
+              </div>
+              <div class="text-container-tab">
+                <h4 id="calendar-tab-text">
+                  View your events or assignments and stay on track.
+                </h4>
+              </div>
+              <div class="button-container">
+                <a href="calendarPage.html"
+                  ><button id="calendar-button">Go to Calendar</button></a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+        <!--Notes Tab-->
+        <div class="pager-box" id="notes-box">
+          <div class="pager-content">
+            <div class="pager-content-inner-container">
+              <div class="icon-container">
+                <img src="../Visual Assets/big-notes-icon-purple.svg" />
+              </div>
+              <div class="text-container-tab">
+                <h2 class="tab-header">Notes</h2>
+              </div>
+              <div class="text-container-tab">
+                <h4 id="notes-tab-text">
+                  Access your notebooks and continue where you left off.
+                </h4>
+              </div>
+              <div class="button-container">
+                <a href="notesPage.html"
+                  ><button id="notes-button">Go to Notes</button></a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+        <!--Music Tab-->
+        <div class="pager-box" id="music-box">
+          <div class="pager-content">
+            <div class="pager-content-inner-container">
+              <div class="icon-container">
+                <img src="../Visual Assets/big-music-icon-green.svg" />
+              </div>
+              <div class="text-container-tab">
+                <h2 class="tab-header">Music</h2>
+              </div>
+              <div class="text-container-tab">
+                <h4 id="music-tab-text">
+                  Focus, relax, or vibe. Chose your preferred streaming service.
+                </h4>
+              </div>
+              <div class="button-container">
+                <a href="musicPage.html"
+                  ><button id="music-button">Go to Music</button></a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    <div id="chartDiv">
+      <h1 id="weather-title">Weather Throughout the day</h1>
+      <canvas id="myChart"></canvas>
+    </div>
+      <div id="weather-container">
+        <div id="weather-inner-container">
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
